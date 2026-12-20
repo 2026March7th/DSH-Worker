@@ -2,7 +2,15 @@
 
 [返回首页](../README.md) · [模型与文件配置](usage.md)
 
-部署完成后，浏览器通过一个 `https://…workers.dev` 网址访问你的工作区。电脑只在安装和更新时需要开机。
+部署后，工作区在 Cloudflare 上运行，关掉自己的电脑也能使用。发布成功后还要实际打开网址，确认能进入工作区。
+
+## 域名与访问
+
+先试 Cloudflare 提供的 `workers.dev` 正式网址。能正常登录并保存文件，就可以继续用它。本项目在一次实际部署中，默认网址的首页、脚本和样式都返回了 **Error 1101**，同一 Worker 通过自定义域名则能正常打开。具体原因尚未查明，其他部署的结果可能不同。
+
+没有自己的域名，可以在 [DNSHE](https://www.dnshe.com/) 申请免费域名。DNSHE 官网说明，免费域名默认有效期为一年，到期前 180 天内可免费续期。请以实际申请页面的规则为准。不同后缀能否接入 Cloudflare，以添加站点时的结果为准。
+
+遇到 1101 时，建议先[查看报错原因](#排查-1101)。换域名可以作为对照测试，不能保证修复程序异常。
 
 ## 开始之前
 
@@ -53,14 +61,30 @@ npm run deploy
 
 如果只想检查代码能否打包，运行 `npm run deploy:check`。该命令使用本地示例配置，不会发布，也不能确认账号权限。真正发布时只使用 `npm run deploy`，它会读取站点配置并处理数据库和密钥。
 
-## 3. 打开网站
+## 3. 验证正式网址
 
 在 **Workers & Pages → 你的 Worker → Settings → Domains & Routes** 中找到 `workers.dev` 网址。比如站点名为 `my-dsh`，账号子域名为 `example`，网址就是 `https://my-dsh.example.workers.dev`。
 
-1. 用文本编辑器打开 `.local/initial-password.txt`，复制密码登录。
+1. 用浏览器打开正式网址。若出现 **Error 1101**，先按下方步骤排查。看到登录页后，用文本编辑器打开 `.local/initial-password.txt`，复制密码登录。
 2. 进入「设置 → 修改密码」。新密码为 8 至 200 个字符，可用英文字母、数字、半角符号和普通空格。请用密码管理器保存。改完后所有设备都需要重新登录，初始密码文件不会自动更新。
 3. 打开「工作区文件」，新建一个文本并保存，刷新后再打开。看到原文说明数据库已连接。这个检查不调用模型。
 4. 需要配置 AI 时再阅读[使用手册](usage.md)。免费目录可能随时变化，实际使用第三方模型可能消耗积分或费用。
+
+### 排查 1101
+
+[Cloudflare 对 1101 的说明](https://developers.cloudflare.com/workers/observability/errors/)指向 Worker 运行时异常。看到这个错误，说明请求已经到达 Cloudflare。单凭这个错误码无法判断是否需要自定义域名。
+
+1. 记下出错时间、访问路径和错误页上的 Ray ID（请求编号）。先别删数据库、重新生成密钥或反复改密码。
+2. 打开 **Workers & Pages → 你的 Worker → Logs → Live**，保持[实时日志](https://developers.cloudflare.com/workers/observability/logs/real-time-logs/)打开，在另一个标签页刷新出错的网址。查看同一时间的异常信息。分享日志前请去掉密钥、Cookie 和个人信息。
+3. 如果登录页可以打开，只有登录或保存时报错，检查 `DB` 绑定、建表结果和两个 Secret。若首页和 `/app.js` 都返回 1101，可以用下面的自定义域名访问同一个 Worker 做对照。
+4. 若两个网址都报错，优先根据日志检查代码和配置。若只有默认网址报错，可以先用能正常登录和保存的自定义域名，保留出错请求的编号以便继续排查。
+
+### 绑定自定义域名（可选）
+
+1. 在部署 Worker 的同一 Cloudflare 账号中[添加站点](https://developers.cloudflare.com/fundamentals/manage-domains/add-site/)。若域名已在该账号中显示为 **Active（已激活）**，直接跳到第 3 步。
+2. 如果使用 DNSHE 新申请的域名，先确认 Cloudflare 接受该域名，再把 Cloudflare 分配的名称服务器（NS）填入 DNSHE 的域名管理页面。等待 Cloudflare 显示 **Active**。若不支持该后缀，先不要更改 NS。
+3. 进入 **Workers & Pages → 你的 Worker → Settings → Domains & Routes → Add → Custom Domain**。输入一个未被使用的完整网址主机名，例如 `chat.example.com`，不带 `https://` 或路径，确认添加。[Cloudflare 自定义域名指南](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+4. 等待证书生效，打开新网址，用同一工作区密码重新登录并测试文件读写。无需重新部署或新建数据库。
 
 ## 更新与换电脑
 
@@ -87,7 +111,8 @@ npm run deploy
 | 建库成功，程序没有识别 UUID | 打开控制台的 D1，找到与站点同名且以 `-data` 结尾的数据库。复制 **Database ID**，在 `.local/site.json` 中将 `"databaseId": null` 改成 `"databaseId": "复制的UUID"`。确认是你刚创建的库，再执行 `npm run deploy` |
 | 建表或部署途中失败 | 保留 `.local`，检查授权、账号和额度后重试。不要把其他项目的 UUID 填进来 |
 | 页面出现找不到表或配置未就绪 | 在 Worker 设置中核对 D1 绑定名 `DB`、两个 Secret 的名称，以及迁移是否成功。用原始配置重新部署 |
-| 部署成功却打不开 | 核对网址和 `workers.dev` 入口是否启用。换个网络判断默认网址是否可达。某些网络可能无法访问该后缀 |
+| 网页显示 Error 1101 | 先看[实时日志和对照测试步骤](#排查-1101) |
+| 浏览器提示找不到域名或连接超时 | 核对网址和入口是否启用，再换一个网络检查能否访问 |
 | 初始密码无效 | 确认打开了正确的站点。网页修改过密码后旧密码不再可用。连续输错请稍后再试，网站不提供找回密码功能 |
 | 只有模型报错 | 先试文件读写。若工作区正常，请在账号池核对授权、模型目录、余额和渠道返回的提示 |
 

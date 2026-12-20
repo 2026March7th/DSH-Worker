@@ -2,7 +2,7 @@
 
 在 Cloudflare Workers 上运行的个人 AI 工作区。通过浏览器聊天、管理云端文件、使用自己的模型接口，部署后可以关掉电脑。
 
-本项目是 [DSH Desktop v2.0.29-next](https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.29-next) 的非官方网页适配版。前端与 API 打包在一个 Worker 中，数据保存在一个 D1 数据库里。默认使用 Cloudflare 提供的 `workers.dev` 网址。
+本项目是 [DSH Desktop v2.0.29-next](https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.29-next) 的非官方网页适配版。前端与 API 打包在一个 Worker 中，数据保存在一个 D1 数据库里。
 
 [图文使用手册](docs/usage.md) · [部署与更新](docs/deploy.md) · [安全与隐私](SECURITY.md) · [上游来源](vendor/来源说明.md)
 
@@ -10,7 +10,11 @@
 
 ## 快速部署
 
-准备一个 [Cloudflare 账号](https://dash.cloudflare.com/)、[Node.js 24](https://nodejs.org/) 和 [Git](https://git-scm.com/)。第一次使用 Workers，请先在控制台 **Workers & Pages** 页面确认已有 [workers.dev 子域名](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)。不需要买域名、开通 R2 或提供 AI 密钥。
+**先确认网址能否使用。** 部署时可以先用 Cloudflare 提供的 `workers.dev` 网址。如果能打开登录页并正常登录，就无须另绑域名。本项目在一次实际部署中遇到过默认网址返回 **Error 1101**、同一 Worker 通过自定义域名访问正常的情况。遇到相同错误，请先看[域名说明与排查步骤](docs/deploy.md#域名与访问)。
+
+没有自己的域名，可以在 [DNSHE](https://www.dnshe.com/) 申请免费域名。选择前请确认该后缀能否接入 Cloudflare，并留意续期要求。
+
+准备一个 [Cloudflare 账号](https://dash.cloudflare.com/)、[Node.js 24](https://nodejs.org/) 和 [Git](https://git-scm.com/)。第一次使用 Workers，请先在控制台 **Workers & Pages** 页面确认已有 [workers.dev 子域名](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)。安装时无须开通 R2 或提供 AI 密钥。
 
 在终端逐行执行。Windows 用户可以用命令提示符（CMD）。
 
@@ -25,7 +29,7 @@ npm run deploy
 
 1. `setup` 只在电脑上生成随机站点名、初始密码和密钥。只需执行一次。
 2. `login` 打开浏览器，选择要部署的 Cloudflare 账号并授权。
-3. `deploy` 首次创建数据库、建表并发布正式版。按终端提示确认后，在控制台点开同名 Worker 的网址。
+3. `deploy` 首次创建数据库、建表并发布正式版。在控制台打开同名 Worker 的正式网址，确认看到登录页面。若显示 1101，请按[故障排查](docs/deploy.md#排查-1101)检查。
 4. 用 **`.local/initial-password.txt`** 里的密码登录，在「设置 → 修改密码」里更换。请在部署成功后安全备份 `.local/site.json` 和 `.local/secrets.json`。
 
 没有 Git 也可以用 GitHub 的 **Code → Download ZIP**，解压后在含有 `package.json` 的目录从 `npm ci` 开始。遇到数据库、授权或打不开页面的问题，请看[配置与故障排查](docs/deploy.md)。
