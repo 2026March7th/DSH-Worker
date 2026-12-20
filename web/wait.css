@@ -1,0 +1,12 @@
+.wait-line{display:flex;align-items:center;gap:6px;padding:6px 10px 7px;flex-wrap:wrap;line-height:1.5;color:var(--soft);font-size:13px}
+.wait-line svg{flex:none;color:var(--muted)}
+.wait-line span{font-variant-numeric:tabular-nums;flex:1 0 auto}
+.wait-line button{padding:4px 7px;line-height:18px;font-weight:500;font-size:13px;margin-left:auto}
+.send-note{color:var(--muted);font-size:12px;text-align:center;line-height:1.5;padding:6px 4px 0;overflow-wrap:anywhere}
+.work .send-note+.stats{padding-top:2px;min-height:26px}
+@media(max-width:540px){
+  .wait-line{padding:4px 3px;gap:4px;font-size:12px}
+  .wait-line span{flex:1 1 160px}
+  .wait-line button{font-size:12px;padding:4px}
+  .send-note{font-size:11px;padding:4px 0 0}
+}

@@ -1,0 +1,63 @@
+.pool-dialog{width:min(974px,95vw);border-radius:15px}
+.pool-dialog .panel{padding:0;gap:0}
+.accounts{display:grid;grid-template-columns:214px 1fr;height:min(670px,calc(90dvh - 65px));font-size:13px;min-height:0}
+.accounts nav{display:flex;flex-direction:column;gap:6px;overflow:auto;background:var(--side);border-right:1px solid var(--line);padding:14px 10px}
+.accounts nav button{justify-content:start;gap:10px;font-weight:550;padding:9px 10px;border:1px solid transparent;text-overflow:ellipsis;white-space:nowrap;flex:none}
+.accounts nav button.selected{background:color-mix(in srgb,var(--blue) 15%,transparent);border-color:color-mix(in srgb,var(--blue) 45%,transparent);color:var(--blue)}
+.accounts nav small{margin-left:auto}
+.accounts nav input{width:100%;min-width:0;flex:none;position:sticky;top:0;background:var(--side);z-index:1}
+.accounts nav button span:nth-child(2){overflow:hidden;text-overflow:ellipsis}
+.accounts .batch-tools{gap:7px}
+.accounts .batch-tools button:first-child{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 42%,transparent)}
+.accounts .batch-row{padding:12px;border:1px solid var(--line);border-radius:9px;cursor:pointer;overflow-wrap:anywhere}
+.accounts .batch-row:has(:checked){background:color-mix(in srgb,var(--blue) 7%,var(--side))}
+.accounts .batch-row span{max-width:55%;text-align:right}
+.accounts .batch-row small,.accounts .model-row small{display:block;color:var(--soft);margin-top:4px}
+.accounts .batch progress{width:100%;accent-color:var(--blue);height:8px}
+.accounts .catalog{border-top:1px solid var(--line);padding-top:10px}
+.accounts .catalog input{min-width:0;flex:1}
+.accounts .model-row{margin-top:5px}
+.accounts .model-row button.label{flex:1;min-width:0;text-align:left;justify-content:flex-start;overflow-wrap:anywhere}
+.accounts .acct textarea{min-height:86px;width:100%;resize:vertical}
+.accounts .acct[draggable=true] .lucide-grip-vertical{cursor:grab}
+.accounts .acct b,.accounts .acct small{overflow-wrap:anywhere}
+.credit-packs{font-size:12px;color:var(--soft);border-left:2px solid var(--line);padding-left:10px}
+.credit-packs .line{margin:7px 0 0}
+.credit-packs strong{font-weight:500;color:var(--blue)}
+.monogram{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:7px;font-size:15px;font-weight:700;color:white;background:#278265}
+.c1{background:#f1d444;color:#232314}.c2{background:#5761bc}.c3{background:#3c77e3}.c4{background:#7d699a}
+.accounts section{padding:22px 24px 32px;overflow:auto;min-width:0;display:flex;flex-direction:column;gap:14px}
+.accounts section>*{flex:none}
+.accounts summary{cursor:pointer;font-weight:500}
+.accounts h3{font-size:16px;margin:0 auto 0 0}
+.accounts ol{padding-left:21px;line-height:1.85;color:var(--soft)}
+.accounts section button{font-size:12.5px;padding:5px 9px;border-radius:6px;gap:5px}
+.accounts section button:not(.primary,.entry){border:1px solid var(--line)}
+.accounts section button.primary{padding:7px 13px}
+.accounts .acct{padding:14px 15px;border-radius:11px;background:var(--side);border:1px solid var(--line);display:flex;flex-direction:column;gap:9px}
+.acct .status-dot{height:8px;width:8px;margin:0 3px}
+.acct .status-dot.off{background:var(--muted)}
+.acct [aria-checked=true]{color:#27a467}
+.acct small,.accounts .dim,.accounts details small{color:var(--soft)}
+.acct.review label{cursor:pointer}
+[data-ds-dark-theme] .accounts .acct,[data-ds-dark-theme] .accounts nav button:not(.selected){background:#353537;border-color:#49494d}
+[data-ds-dark-theme] .accounts nav button:not(.selected):hover{background:#414146}
+[data-ds-dark-theme] .accounts section,[data-ds-dark-theme] .accounts nav{background:#161618}
+.accounts section button[aria-checked=true]{border-color:#34874c66}
+.accounts .acct button:hover{background:var(--hover)}
+.empty-pool{margin:auto;text-align:center;display:grid;gap:10px;justify-items:center;color:var(--muted)}
+.panel:has(.accounts) .toast{position:absolute;bottom:10px;align-self:center;left:auto}
+@media(max-width:720px){
+  .accounts{display:flex;flex-direction:column}
+  .accounts nav{flex-direction:row;flex:none;padding:6px;border:0;border-bottom:1px solid var(--line)}
+  .accounts nav input{width:132px;position:static}
+  .accounts .batch-row{padding:8px;gap:5px}
+  .accounts .batch-tools{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+  .accounts .batch-tools button{font-size:12px;padding:6px}
+  .accounts nav button{padding:4px 8px;gap:6px}
+  .accounts section{padding:16px;flex:1}
+  .accounts .acct{padding:10px}
+  .accounts .acct button{font-size:12px}
+  .accounts .monogram{width:21px;height:21px}
+  .accounts h3{font-size:15px}
+}

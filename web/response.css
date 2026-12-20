@@ -1,0 +1,14 @@
+.reasoning{margin:0 0 12px;color:var(--soft)}
+.reasoning button{font-size:14px;font-weight:520;line-height:20px;padding:5px 7px;margin-left:-6px;gap:6px}
+.reasoning button svg:first-child{color:var(--blue)}
+.reasoning button svg:last-child{color:var(--muted)}
+.reasoning button[aria-expanded=true] svg:last-child{transform:rotate(90deg)}
+.reasoning-body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:.91em;max-height:min(315px,32dvh);overflow:auto;margin:6px 0 0 7px;padding:0 13px;border-left:2px solid var(--edge);scrollbar-width:thin}
+.account-notice{display:flex;align-items:center;gap:6px;font-size:12px;line-height:1.5;color:var(--muted);margin:6px 0}
+.send-note{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 8px}
+.send-note .route-switch{font-size:inherit;color:var(--soft);padding:2px 4px;gap:5px}
+.route-switch i{display:inline-block;width:24px;height:14px;border-radius:14px;background:var(--muted);padding:2px}
+.route-switch i:after{content:"";display:block;width:10px;height:10px;border-radius:50%;background:white}
+.route-switch[aria-checked=true] i{background:#4274e8}
+.route-switch[aria-checked=true] i:after{transform:translateX(10px)}
+@media(max-width:540px){.send-note .route-switch{font-size:12px;padding:4px 6px}.send-note{gap:0 6px}.reasoning-body{padding-inline:10px}}

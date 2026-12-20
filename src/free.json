@@ -1,0 +1,432 @@
+[
+  {
+    "id": "kilo-auto/free",
+    "name": "Kilo Auto Free",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 256000,
+    "maxOutput": 32768,
+    "canDisableThinking": false,
+    "regionSensitive": false,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "upstage/solar-mini-4-5-free",
+    "name": "Kilo Solar Mini 4.5",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 524288,
+    "maxOutput": 131072,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "prime-intellect/intellect-4:free",
+    "name": "Kilo INTELLECT-4",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 1048576,
+    "maxOutput": 131072,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "scaledown/toolcall-fast:free",
+    "name": "Kilo Toolcall Fast",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 100000,
+    "maxOutput": 90000,
+    "canDisableThinking": false,
+    "regionSensitive": false,
+    "tags": [
+      "long-output"
+    ]
+  },
+  {
+    "id": "~recursive/flint-latest:free",
+    "name": "Kilo Flint Latest",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 262144,
+    "maxOutput": 235929,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "recursive/flint-v1.1:free",
+    "name": "Kilo Flint 1.1",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 262144,
+    "maxOutput": 235929,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "scaledown/toolcall:free",
+    "name": "Kilo Toolcall",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 1000000,
+    "maxOutput": 900000,
+    "canDisableThinking": false,
+    "regionSensitive": false,
+    "tags": [
+      "long-context",
+      "long-output"
+    ]
+  },
+  {
+    "id": "liquid/lfm-3-1.7b:free",
+    "name": "Kilo LFM3-1.7B",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 262144,
+    "maxOutput": 8192,
+    "canDisableThinking": false,
+    "regionSensitive": false,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "name": "Kilo Nemotron 3.5 Super VL",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": true,
+    "reasoning": true,
+    "contextWindow": 1000000,
+    "maxOutput": 131072,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "vision",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "nvidia/nemotron-3.5-lightning:free",
+    "name": "Kilo Nemotron 3.5 Lightning",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 1000000,
+    "maxOutput": 65536,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "name": "Kilo Nemotron 3 Ultra",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 1000000,
+    "maxOutput": 65536,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "name": "Kilo Nemotron 3 Nano Omni",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": true,
+    "reasoning": true,
+    "contextWindow": 256000,
+    "maxOutput": 65536,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "vision",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  },
+  {
+    "id": "openrouter/free",
+    "name": "Kilo OpenRouter Free Models Router",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": true,
+    "reasoning": true,
+    "contextWindow": 200000,
+    "maxOutput": 32768,
+    "canDisableThinking": false,
+    "regionSensitive": false,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "tags": [
+      "long-context",
+      "vision",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "stealth/glyph-cluster",
+    "name": "Kilo Glyph Cluster",
+    "channel": "kilo",
+    "wire": "chat",
+    "vision": false,
+    "reasoning": true,
+    "contextWindow": 256000,
+    "maxOutput": 256000,
+    "canDisableThinking": true,
+    "regionSensitive": false,
+    "efforts": [
+      "disabled",
+      "low",
+      "medium",
+      "high"
+    ],
+    "effortDefault": "high",
+    "effortPatch": {
+      "reasoning": {
+        "effort": "$effort"
+      }
+    },
+    "effortOffPatch": {
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "tags": [
+      "long-context",
+      "reasoning",
+      "thinking-levels",
+      "long-output"
+    ]
+  }
+]

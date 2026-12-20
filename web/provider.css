@@ -1,0 +1,30 @@
+.model-popover .add-provider,.panel .add-provider{flex:none;justify-content:flex-start;color:var(--ink);font-weight:550;gap:6px;min-height:36px}
+.panel .add-provider{border:1px solid var(--edge);padding:10px 12px;border-radius:10px}
+.model-popover .add-provider{font-size:12.5px;margin:0 0 3px;padding-inline:7px}
+.add-provider svg{color:var(--blue)}
+.add-provider small{margin-left:auto;font-size:11.5px;font-weight:400;color:var(--soft)}
+.provider-fields{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px}
+.provider-fields label,.provider-fields select{min-width:0}
+.provider-models{display:flex;flex-direction:column;gap:8px;font-size:13px}
+.provider-models .line input:not([type=checkbox],[type=radio]){flex:1}
+.provider-models .line button{flex:none}
+.provider-models>button{align-self:flex-start}
+.provider-models .provider-catalog{padding:8px;background:var(--side);border:1px solid var(--line);border-radius:10px}
+.provider-options{max-height:min(22dvh,180px);overflow-y:auto;margin-top:6px;overscroll-behavior:contain}
+.provider-options label.line{min-height:32px;padding:5px;gap:8px;cursor:pointer;overflow-wrap:anywhere}
+.provider-options label:hover{background:var(--hover);border-radius:6px}
+.provider-options .line input{flex:none;accent-color:var(--blue);height:15px;width:15px}
+.provider-form small{line-height:1.55}
+dialog .panel:has(>.provider-form){padding-bottom:0;scroll-padding-bottom:86px}
+.provider-actions{position:sticky;bottom:0;background:var(--raised);border-top:1px solid var(--line);padding:10px 0 14px}
+.provider-actions .error{padding:0 0 6px;font-size:13px}
+@media(max-width:550px){
+  .provider-fields{grid-template-columns:minmax(0,1fr)}
+  .panel .provider-form label input,.panel .provider-form select,.panel .provider-models input{font-size:16px}
+  .provider-options label.line{min-height:38px}
+  .add-provider small{font-size:11px}
+}
+@media(max-width:365px){
+  .panel button.add-provider,.model-popover button.add-provider{flex-wrap:wrap}
+  .add-provider small{flex-basis:100%;padding-left:21px}
+}

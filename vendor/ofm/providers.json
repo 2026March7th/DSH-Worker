@@ -1,0 +1,450 @@
+[
+  {
+    "id": "kilo",
+    "name": "Kilo.ai",
+    "base": "https://ai-gateway.kilo.ai/api/v1",
+    "model": "kilo-auto/free",
+    "kind": "openai"
+  },
+  {
+    "id": "open_router",
+    "name": "OpenRouter",
+    "base": "https://openrouter.ai/api/v1",
+    "model": "openrouter/free",
+    "kind": "openai"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "base": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro",
+    "kind": "openai"
+  },
+  {
+    "id": "siliconflow",
+    "name": "SiliconFlow",
+    "base": "https://api.siliconflow.com/v1",
+    "model": "deepseek-ai/DeepSeek-V4-Pro",
+    "kind": "openai"
+  },
+  {
+    "id": "gemini",
+    "name": "Google",
+    "base": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-4-carbon",
+    "kind": "openai"
+  },
+  {
+    "id": "minimax-cn",
+    "name": "MiniMax (CN)",
+    "base": "https://api.minimaxi.com/anthropic/v1",
+    "model": "MiniMax-M3",
+    "kind": "anthropic"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "base": "https://api.minimax.io/v1",
+    "model": "MiniMax-M3",
+    "kind": "openai"
+  },
+  {
+    "id": "glm-cn",
+    "name": "Zhipu GLM (CN)",
+    "base": "https://open.bigmodel.cn/api/coding/paas/v4",
+    "model": "glm-5.3",
+    "kind": "openai"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "base": "https://api.moonshot.ai/v1",
+    "model": "kimi-k2.5",
+    "kind": "openai"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "base": "https://api.anthropic.com/v1",
+    "model": "claude-sonnet-4-20250514",
+    "kind": "anthropic"
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "base": "https://api.groq.com/openai/v1",
+    "model": "llama-3.3-70b-versatile",
+    "kind": "openai"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "base": "https://api.mistral.ai/v1",
+    "model": "mistral-large-latest",
+    "kind": "openai"
+  },
+  {
+    "id": "qwencloud",
+    "name": "Alibaba Token Plan",
+    "base": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.8-max-preview",
+    "kind": "openai"
+  },
+  {
+    "id": "volcengine-ark",
+    "name": "Volcengine Ark",
+    "base": "https://ark.cn-beijing.volces.com/api/coding/v3",
+    "model": "Doubao-Seed-2.0-Code",
+    "kind": "openai"
+  },
+  {
+    "id": "zai",
+    "name": "Z.ai Coding Plan",
+    "base": "https://api.z.ai/api/coding/paas/v4",
+    "model": "glm-5.4",
+    "kind": "openai"
+  },
+  {
+    "id": "agnes",
+    "name": "Agnes AI",
+    "base": "https://apihub.agnes-ai.com/v1",
+    "model": "agnes-2.0-flash",
+    "kind": "openai"
+  },
+  {
+    "id": "alibaba_cloud",
+    "name": "Alibaba Cloud",
+    "base": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen4-max",
+    "kind": "openai"
+  },
+  {
+    "id": "baidu",
+    "name": "Baidu Qianfan",
+    "base": "https://qianfan.baidubce.com/v2",
+    "model": "deepseek-v4-pro",
+    "kind": "openai"
+  },
+  {
+    "id": "bedrock",
+    "name": "Amazon Bedrock",
+    "base": "https://bedrock-mantle.us-east-1.api.aws/v1",
+    "model": "openai.gpt-oss-120b",
+    "kind": "openai"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "base": "https://api.cerebras.ai/v1",
+    "model": "gpt-oss-120b",
+    "kind": "openai"
+  },
+  {
+    "id": "cheaperinference",
+    "name": "Cheaper Inference",
+    "base": "https://api.cheaperinference.com/v1",
+    "model": "gpt-5.4-mini",
+    "kind": "openai"
+  },
+  {
+    "id": "chutes",
+    "name": "Chutes",
+    "base": "https://llm.chutes.ai/v1",
+    "model": "Qwen/Qwen3-32B-TEE",
+    "kind": "openai"
+  },
+  {
+    "id": "cline_pass",
+    "name": "ClinePass",
+    "base": "https://api.cline.bot/api/v1",
+    "model": "cline-pass/glm-5.2",
+    "kind": "openai"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "base": "https://api.cohere.ai/compatibility/v1",
+    "model": "command-r-plus-08-2024",
+    "kind": "openai"
+  },
+  {
+    "id": "deepinfra",
+    "name": "DeepInfra",
+    "base": "https://api.deepinfra.com/v1/openai",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "kind": "openai"
+  },
+  {
+    "id": "experiential",
+    "name": "Experiential Labs",
+    "base": "https://api.experientiallabs.ai/v1",
+    "model": "union-alpha",
+    "kind": "openai"
+  },
+  {
+    "id": "featherless",
+    "name": "Featherless AI",
+    "base": "https://api.featherless.ai/v1",
+    "model": "deepseek-ai/DeepSeek-V4-Pro",
+    "kind": "openai"
+  },
+  {
+    "id": "fireworks",
+    "name": "Fireworks",
+    "base": "https://api.fireworks.ai/inference/v1",
+    "model": "accounts/fireworks/models/deepseek-v3p1",
+    "kind": "openai"
+  },
+  {
+    "id": "glm",
+    "name": "Z.ai (Anthropic wire)",
+    "base": "https://api.z.ai/api/anthropic/v1",
+    "model": "glm-5.3",
+    "kind": "anthropic"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "base": "https://router.huggingface.co/v1",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct:fastest",
+    "kind": "openai"
+  },
+  {
+    "id": "hyperbolic",
+    "name": "Hyperbolic AI",
+    "base": "https://api.hyperbolic.xyz/v1",
+    "model": "Qwen/QwQ-32B",
+    "kind": "openai"
+  },
+  {
+    "id": "kimi_code",
+    "name": "Kimi Code",
+    "base": "https://api.kimi.com/coding/v1",
+    "model": "kimi-k3",
+    "kind": "openai"
+  },
+  {
+    "id": "lightning",
+    "name": "Lightning AI",
+    "base": "https://lightning.ai/api/v1",
+    "model": "lightning-ai/Qwen3.8-27B",
+    "kind": "openai"
+  },
+  {
+    "id": "llm7",
+    "name": "LLM7.io",
+    "base": "https://api.llm7.io/v1",
+    "model": "gpt-5.5",
+    "kind": "openai"
+  },
+  {
+    "id": "mistral_codestral",
+    "name": "Mistral Codestral",
+    "base": "https://codestral.mistral.ai/v1",
+    "model": "codestral-latest",
+    "kind": "openai"
+  },
+  {
+    "id": "morph",
+    "name": "Morph LLM",
+    "base": "https://api.morphllm.com/v1",
+    "model": "morph-v3-large",
+    "kind": "openai"
+  },
+  {
+    "id": "nararoute",
+    "name": "NaraRoute",
+    "base": "https://router.bynara.id/v1",
+    "model": "kimi-k3-free",
+    "kind": "openai"
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius Token Factory",
+    "base": "https://api.tokenfactory.nebius.com/v1",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "kind": "openai"
+  },
+  {
+    "id": "novita",
+    "name": "Novita AI",
+    "base": "https://api.novita.ai/openai/v1",
+    "model": "deepseek/deepseek-v4-flash-0731",
+    "kind": "openai"
+  },
+  {
+    "id": "opencode_go",
+    "name": "OpenCode Go",
+    "base": "https://opencode.ai/zen/go/v1",
+    "model": "deepseek-flash",
+    "kind": "openai"
+  },
+  {
+    "id": "opper",
+    "name": "Opper",
+    "base": "https://api.opper.ai/v3/compat",
+    "model": "claude-sonnet-4-6",
+    "kind": "openai"
+  },
+  {
+    "id": "orcarouter",
+    "name": "OrcaRouter",
+    "base": "https://api.orcarouter.ai/v1",
+    "model": "deepseek/deepseek-v4-flash-free",
+    "kind": "openai"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "base": "https://api.perplexity.ai",
+    "model": "sonar-pro",
+    "kind": "openai"
+  },
+  {
+    "id": "poolside",
+    "name": "Poolside",
+    "base": "https://inference.poolside.ai/v1",
+    "model": "poolside/laguna-s-2.1",
+    "kind": "openai"
+  },
+  {
+    "id": "qwencloud_coding",
+    "name": "Alibaba Coding Plan",
+    "base": "https://coding-intl.dashscope.aliyuncs.com/v1",
+    "model": "qwen3.5-plus",
+    "kind": "openai"
+  },
+  {
+    "id": "sambanova",
+    "name": "SambaNova",
+    "base": "https://api.sambanova.ai/v1",
+    "model": "Meta-Llama-3.3-70B-Instruct",
+    "kind": "openai"
+  },
+  {
+    "id": "scaleway",
+    "name": "Scaleway",
+    "base": "https://api.scaleway.ai/v1",
+    "model": "deepseek/deepseek-v4-flash",
+    "kind": "openai"
+  },
+  {
+    "id": "tencent",
+    "name": "Tencent Hunyuan",
+    "base": "https://api.hunyuan.cloud.tencent.com/v1",
+    "model": "hunyuan-turbos-latest",
+    "kind": "openai"
+  },
+  {
+    "id": "together",
+    "name": "Together AI",
+    "base": "https://api.together.ai/v1",
+    "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "kind": "openai"
+  },
+  {
+    "id": "tokenrouter",
+    "name": "TokenRouter",
+    "base": "https://api.tokenrouter.com/v1",
+    "model": "anthropic/claude-haiku-4.5",
+    "kind": "openai"
+  },
+  {
+    "id": "venice",
+    "name": "Venice AI",
+    "base": "https://api.venice.ai/api/v1",
+    "model": "venice-uncensored-1-2",
+    "kind": "openai"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel AI Gateway",
+    "base": "https://ai-gateway.vercel.sh/v1",
+    "model": "openai/gpt-5.5",
+    "kind": "openai"
+  },
+  {
+    "id": "wafer",
+    "name": "Wafer",
+    "base": "https://pass.wafer.ai/v1",
+    "model": "DeepSeek-V4-Pro",
+    "kind": "openai"
+  },
+  {
+    "id": "wandb",
+    "name": "CoreWeave",
+    "base": "https://api.inference.wandb.ai/v1",
+    "model": "openai/gpt-oss-20b",
+    "kind": "openai"
+  },
+  {
+    "id": "xai",
+    "name": "xAI (Grok)",
+    "base": "https://api.x.ai/v1",
+    "model": "grok-4.6",
+    "kind": "openai"
+  },
+  {
+    "id": "xiaomi-tokenplan",
+    "name": "Xiaomi MiMo Token Plan",
+    "base": "https://token-plan-sgp.xiaomimimo.com/v1",
+    "model": "mimo-v2.5-pro",
+    "kind": "openai"
+  },
+  {
+    "id": "xkiro",
+    "name": "xKiro",
+    "base": "https://api.xkiro.com/v1",
+    "model": "qwen/qwen3.7-flash:free",
+    "kind": "openai"
+  },
+  {
+    "id": "zai_api",
+    "name": "Z.AI",
+    "base": "https://api.z.ai/api/paas/v4",
+    "model": "glm-5.4",
+    "kind": "openai"
+  },
+  {
+    "id": "zenmux",
+    "name": "ZenMux",
+    "base": "https://zenmux.ai/api/v1",
+    "model": "deepseek/deepseek-v4-flash-free",
+    "kind": "openai"
+  },
+  {
+    "id": "bazaarlink",
+    "name": "BazaarLink",
+    "base": "https://bazaarlink.ai/api/v1",
+    "model": "auto:free",
+    "kind": "openai"
+  },
+  {
+    "id": "byteplus",
+    "name": "BytePlus Ark",
+    "base": "https://ark.ap-southeast.bytepluses.com/api/coding/v3",
+    "model": "seed-2-0-pro-260328",
+    "kind": "openai"
+  },
+  {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "base": "https://llm.kimchi.dev/openai/v1",
+    "model": "minimax-m3",
+    "kind": "openai"
+  },
+  {
+    "id": "ollama_cloud",
+    "name": "Ollama Cloud",
+    "base": "https://ollama.com/v1",
+    "model": "gpt-oss:120b",
+    "kind": "openai"
+  },
+  {
+    "id": "opencode_zen",
+    "name": "OpenCode Zen",
+    "base": "https://opencode.ai/zen/v1",
+    "model": "claude-fable-5",
+    "kind": "openai"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "name": "dsh-worker",
+  "version": "2.0.29-next",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs && node scripts/local.mjs",
+    "build": "node scripts/build.mjs && cf build",
+    "deploy": "node scripts/cloud.mjs",
+    "test": "node scripts/build.mjs && node --test --test-concurrency=1 --test-force-exit tests/*.test.mjs && node tests/oauth.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "test:browser": "node scripts/build.mjs && node tests/browser.mjs && node tests/file-browser.mjs",
+    "login": "cf login",
+    "setup": "node scripts/setup.mjs",
+    "deploy:check": "node scripts/build.mjs && cf deploy --dry-run",
+    "dev:init": "node scripts/password.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.0",
+    "cf": "1.2.0",
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261216.0",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.4"
+  },
+  "dependencies": {
+    "lucide-preact": "1.94.0",
+    "markdown-it": "15.1.1",
+    "preact": "11.3.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "description": "Self-hosted DSH web workspace for Cloudflare Workers and D1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2026March7th/DSH-Worker.git"
+  }
+}

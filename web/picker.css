@@ -1,0 +1,14 @@
+.model-popover{display:flex;flex-direction:column;position:fixed;z-index:18;width:360px;padding:5px;border-radius:16px;overflow:hidden;background:var(--raised);border:1px solid var(--line);box-shadow:0 10px 32px #0002;color:var(--ink);font-size:13px}
+[data-ds-dark-theme] .model-popover{background:#26272d;color:#f2f3f6;border-color:#ffffff09;box-shadow:0 8px 24px #0002}
+.model-search{display:flex;align-items:center;padding:1px 1px 2px 5px}
+.model-search input[type=search]{background:transparent;color:inherit;border:0;width:100%;height:29px;padding:4px 2px;font-size:12px}
+.model-search input::placeholder,.model-search button{color:var(--muted)}
+.model-options{flex:1;overflow-y:auto;overscroll-behavior:contain;scroll-padding-top:23px;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
+.model-options .model-group{position:sticky;top:0;z-index:1;border-radius:7px;padding:0 7px;font-size:11.5px;line-height:21px;font-weight:550;background:var(--side);color:var(--soft)}
+[data-ds-dark-theme] .model-group{background:#303138;color:#b0b2bc}
+.model-options button{width:100%;padding:6px 7px;min-height:34px;line-height:20px;gap:6px;font-size:12.5px;white-space:nowrap;font-weight:500;justify-content:start}
+.model-options button span{text-overflow:ellipsis;overflow:hidden;flex:1}
+.model-options button svg{color:var(--blue);flex:none}
+.model-options button.highlight,.model-options button:hover{background:var(--hover)}
+.model-options .dim{text-align:center;padding:26px 8px}
+@media(pointer:coarse){.model-search input[type=search]{font-size:16px;min-height:38px}.model-options button{min-height:40px;font-size:13px}}
